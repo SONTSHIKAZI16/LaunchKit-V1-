@@ -90,9 +90,9 @@ export function LaunchDashboard({ launches, userName, userEmail }: LaunchDashboa
       <aside className="dashboard-sidebar">
         <Brand />
         <div className="sidebar-workspace">
-          <span aria-hidden="true" className="workspace-avatar">LK</span>
+          <span aria-hidden="true" className="workspace-avatar">ML</span>
           <div className="workspace-details">
-            <strong>LaunchKit</strong>
+            <strong>Mthiya LaunchKit</strong>
             <span>Personal launch plans</span>
           </div>
         </div>
@@ -130,7 +130,7 @@ export function LaunchDashboard({ launches, userName, userEmail }: LaunchDashboa
 
         <header className="dashboard-topbar">
           <nav aria-label="Breadcrumb" className="breadcrumbs">
-            <span>LaunchKit</span>
+            <span>Mthiya LaunchKit</span>
             <ChevronRight aria-hidden="true" />
             <strong>{copy.label}</strong>
           </nav>

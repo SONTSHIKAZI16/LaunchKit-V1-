@@ -29,7 +29,7 @@ export function LaunchOverview({
         <section aria-labelledby="empty-launches-title" className="empty-state">
           <span aria-hidden="true" className="empty-state-icon"><Rocket /></span>
           <h2 id="empty-launches-title">Your first launch starts with one plan</h2>
-          <p>Create a launch, choose a checklist, and LaunchKit keeps every next step in one calm place.</p>
+          <p>Create a launch, choose a checklist, and Mthiya LaunchKit keeps every next step in one calm place.</p>
           <Button className="action-button" onClick={onCreateLaunch} type="button">
             <Plus aria-hidden="true" data-icon="inline-start" />
             Create a launch

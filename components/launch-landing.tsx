@@ -37,7 +37,7 @@ export function LaunchLanding() {
             <span className="eyebrow"><span aria-hidden="true" className="eyebrow-dot" /> A calmer way to launch</span>
             <h1 className="landing-title" id="landing-title">Your next big launch <span>starts here.</span></h1>
             <p className="landing-lead">
-              Bring the moving pieces together. LaunchKit gives your idea a plan, your plan a pace, and your team a clear next step.
+              Bring the moving pieces together. Mthiya LaunchKit gives your idea a plan, your plan a pace, and your team a clear next step.
             </p>
             <div className="landing-actions">
               <Link className="button-link primary-link" href="/sign-up">Build your launch plan <ArrowRight aria-hidden="true" /></Link>
@@ -53,7 +53,7 @@ export function LaunchLanding() {
             <div aria-hidden="true" className="illustration-glow" />
             <div className="illustration-topbar">
               <div aria-hidden="true" className="illustration-window-dots"><span /><span /><span /></div>
-              <span>LAUNCHKIT / SAMPLE PLAN</span>
+              <span>MTHIYA LAUNCHKIT / SAMPLE PLAN</span>
               <span>•••</span>
             </div>
             <div className="illustration-card">
@@ -79,7 +79,7 @@ export function LaunchLanding() {
           </div>
         </section>
 
-        <section aria-label="How LaunchKit helps" className="landing-features">
+        <section aria-label="How Mthiya LaunchKit helps" className="landing-features">
           {features.map(({ icon: Icon, title, description }) => (
             <article className="feature-card" key={title}>
               <span aria-hidden="true" className="feature-icon"><Icon /></span>

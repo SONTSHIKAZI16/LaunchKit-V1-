@@ -39,7 +39,7 @@ export function AuthForm({ mode }: AuthFormProps) {
         router.replace('/')
         router.refresh()
       } catch {
-        setError('We could not reach LaunchKit right now. Please try again.')
+        setError('We could not reach Mthiya LaunchKit right now. Please try again.')
       }
     })
   }
@@ -76,13 +76,13 @@ export function AuthForm({ mode }: AuthFormProps) {
             </form>
 
             <p className="auth-switch">
-              {isSignUp ? 'Already have an account? ' : 'New to LaunchKit? '}
+              {isSignUp ? 'Already have an account? ' : 'New to Mthiya LaunchKit? '}
               <Link href={isSignUp ? '/sign-in' : '/sign-up'}>{isSignUp ? 'Sign in' : 'Create an account'}</Link>
             </p>
           </section>
         </div>
       </main>
-      <aside aria-label="About LaunchKit" className="auth-story">
+      <aside aria-label="About Mthiya LaunchKit" className="auth-story">
         <div>
           <span className="eyebrow"><span aria-hidden="true" className="eyebrow-dot" /> Keep the big picture close</span>
           <h2>Make room for the work that matters.</h2>
