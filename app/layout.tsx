@@ -4,13 +4,13 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: {
-    default: 'LaunchKit — your launch, in motion',
-    template: '%s · LaunchKit',
+    default: 'Mthiya LaunchKit — your launch, in motion',
+    template: '%s · Mthiya LaunchKit',
   },
   description:
     'Plan your product launch with clear milestones, reusable checklists, and progress that stays in one place.',
-  applicationName: 'LaunchKit',
-  generator: 'LaunchKit',
+  applicationName: 'Mthiya LaunchKit',
+  generator: 'Mthiya LaunchKit',
   icons: {
     icon: '/icon.svg',
   },
