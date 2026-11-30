@@ -537,6 +537,10 @@
   align-self: flex-start;
 }
 
+.auth-main .brand-name {
+  display: none;
+}
+
 .auth-card-wrap {
   display: grid;
   width: min(100%, 26rem);
@@ -1645,7 +1649,11 @@
 
   .auth-main {
     min-height: 100svh;
-    padding: 1.4rem 1.15rem;
+    padding: 2.6rem 2.6rem 2rem;
+  }
+
+  .auth-main .auth-card h1 {
+    font-size: 2.5rem;
   }
 
   .auth-story {
@@ -1653,7 +1661,8 @@
   }
 
   .auth-card-wrap {
-    margin: 1.5rem auto;
+    display: block;
+    margin: 2.4rem auto 0;
   }
 
   .dashboard-topbar {
