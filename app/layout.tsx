@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: '%s · Mthiya LaunchKit',
   },
   description:
-    'Plan your product launch with clear milestones, reusable checklists, and progress that stays in one place.',
+    'Bring your launch plan, milestones, and next steps into one clear workspace. Mthiya LaunchKit keeps your big idea moving toward launch day.',
   applicationName: 'Mthiya LaunchKit',
   generator: 'Mthiya LaunchKit',
   icons: {
@@ -19,8 +19,8 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   colorScheme: 'light dark',
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f5f5fa' },
-    { media: '(prefers-color-scheme: dark)', color: '#181923' },
+    { media: '(prefers-color-scheme: light)', color: '#f7f4ed' },
+    { media: '(prefers-color-scheme: dark)', color: '#211f1b' },
   ],
 }
 

@@ -1,23 +1,43 @@
 import Link from 'next/link'
-import { ArrowRight, CalendarDays, Check, CircleCheck, Layers3, ListChecks, Sparkles } from 'lucide-react'
+import {
+  ArrowRight,
+  ArrowUpRight,
+  CalendarDays,
+  Check,
+  CircleCheck,
+  Layers3,
+  ListChecks,
+  Sparkles,
+  Target,
+} from 'lucide-react'
 import { Brand } from '@/components/brand'
 
 const features = [
   {
-    icon: ListChecks,
-    title: 'Know what comes next',
-    description: 'Turn the big, blurry goal into a clear checklist you can actually move through.',
+    icon: Target,
+    number: '01',
+    title: 'Start with the why',
+    description: 'Get clear on what you are launching and the moment you are working toward.',
   },
   {
     icon: Layers3,
-    title: 'Start with a solid plan',
-    description: 'Use a launch template for products, feature releases, or your next newsletter.',
+    number: '02',
+    title: 'Make the plan yours',
+    description: 'Begin with a thoughtful template, then shape the steps around your launch.',
   },
   {
-    icon: CalendarDays,
-    title: 'Keep the date in view',
-    description: 'Track progress and the launch date together, without another sprawling spreadsheet.',
+    icon: ListChecks,
+    number: '03',
+    title: 'Keep the next step close',
+    description: 'See what is done, what is moving, and what deserves your focus next.',
   },
+]
+
+const previewTasks = [
+  { label: 'Write the one-line product promise', complete: true },
+  { label: 'Choose your first launch audience', complete: true },
+  { label: 'Shape the launch page', complete: true },
+  { label: 'Prepare the announcement', complete: false },
 ]
 
 export function LaunchLanding() {
@@ -25,71 +45,99 @@ export function LaunchLanding() {
     <div className="landing-shell">
       <header className="landing-nav">
         <Brand />
-        <nav aria-label="Main navigation" className="landing-nav-actions">
-          <Link className="text-link" href="/sign-in">Sign in</Link>
-          <Link className="button-link" href="/sign-up">Create account <ArrowRight aria-hidden="true" /></Link>
+        <nav aria-label="Main navigation" className="site-navigation">
+          <Link className="site-nav-link" href="#how-it-works">How it works</Link>
+          <Link className="site-nav-link" href="#toolkit">The toolkit</Link>
         </nav>
+        <div className="landing-nav-actions">
+          <Link className="text-link" href="/sign-in">Sign in</Link>
+          <Link className="button-link nav-cta" href="/sign-up">Get started <ArrowUpRight aria-hidden="true" /></Link>
+        </div>
       </header>
 
-      <main className="landing-main">
-        <section aria-labelledby="landing-title" className="landing-hero">
-          <div>
-            <span className="eyebrow"><span aria-hidden="true" className="eyebrow-dot" /> A calmer way to launch</span>
-            <h1 className="landing-title" id="landing-title">Your next big launch <span>starts here.</span></h1>
+      <main>
+        <section aria-labelledby="landing-title" className="landing-main landing-hero">
+          <div className="hero-copy">
+            <span className="eyebrow"><span aria-hidden="true" className="eyebrow-dot" /> A little more clarity, from day one</span>
+            <h1 className="landing-title" id="landing-title">A good idea deserves a <span>great launch.</span></h1>
             <p className="landing-lead">
-              Bring the moving pieces together. Mthiya LaunchKit gives your idea a plan, your plan a pace, and your team a clear next step.
+              Turn all the moving pieces into a plan you can actually follow. Mthiya LaunchKit helps you focus on the next step, right through launch day.
             </p>
             <div className="landing-actions">
-              <Link className="button-link primary-link" href="/sign-up">Build your launch plan <ArrowRight aria-hidden="true" /></Link>
-              <Link className="button-link" href="/sign-in">I already have an account</Link>
+              <Link className="button-link primary-link" href="/sign-up">Plan your launch <ArrowRight aria-hidden="true" /></Link>
+              <Link className="secondary-cta" href="#how-it-works">Take a closer look <ArrowUpRight aria-hidden="true" /></Link>
             </div>
-            <div className="landing-proof">
-              <div aria-hidden="true" className="avatar-stack"><span>PL</span><span>MK</span><span>UX</span></div>
-              <span>One clear plan. A lot less launch-week chaos.</span>
-            </div>
+            <p className="hero-note"><Sparkles aria-hidden="true" /> One clear plan. More room for the work that matters.</p>
           </div>
 
-          <div aria-label="Sample launch checklist preview" className="launch-illustration">
-            <div aria-hidden="true" className="illustration-glow" />
+          <aside aria-label="Example launch plan preview" className="launch-illustration">
+            <div aria-hidden="true" className="preview-orbit preview-orbit-one" />
+            <div aria-hidden="true" className="preview-orbit preview-orbit-two" />
             <div className="illustration-topbar">
               <div aria-hidden="true" className="illustration-window-dots"><span /><span /><span /></div>
-              <span>MTHIYA LAUNCHKIT / SAMPLE PLAN</span>
-              <span>•••</span>
+              <span>MTHIYA / YOUR WORKSPACE</span>
+              <span aria-hidden="true" className="preview-menu">•••</span>
             </div>
             <div className="illustration-card">
               <div className="illustration-heading">
                 <div>
-                  <span className="illustration-label">YOUR NEXT MILESTONE</span>
+                  <span className="illustration-label">YOUR NEXT BIG THING</span>
                   <h2>Product launch</h2>
                 </div>
-                <span className="date-pill">In 18 days</span>
+                <span className="date-pill"><CalendarDays aria-hidden="true" /> In 12 days</span>
               </div>
+              <div className="preview-progress-heading"><span>Launch checklist</span><span>3 of 6 done</span></div>
               <div aria-label="3 of 6 tasks completed" className="illustration-progress" role="progressbar" aria-valuemin={0} aria-valuemax={6} aria-valuenow={3}>
                 <span style={{ width: '50%' }} />
               </div>
-              <div className="illustration-meta"><span>3 of 6 tasks complete</span><span>50%</span></div>
-              <div className="illustration-task-list">
-                <div className="illustration-row"><span aria-hidden="true" className="illustration-check"><Check /></span><span>Set your launch goals</span></div>
-                <div className="illustration-row"><span aria-hidden="true" className="illustration-check"><Check /></span><span>Finalize the product story</span></div>
-                <div className="illustration-row"><span aria-hidden="true" className="illustration-check"><Check /></span><span>Review the signup experience</span></div>
-                <div className="illustration-row"><span aria-hidden="true" className="illustration-check pending" /><span>Prepare your launch announcement</span></div>
+              <div className="preview-task-list">
+                {previewTasks.map(({ label, complete }) => (
+                  <div className={`preview-task${complete ? ' is-complete' : ''}`} key={label}>
+                    <span aria-hidden="true" className="illustration-check">{complete && <Check />}</span>
+                    <span>{label}</span>
+                    {complete && <CircleCheck aria-hidden="true" className="preview-task-status" />}
+                  </div>
+                ))}
               </div>
-              <div className="illustration-footer"><span><CircleCheck aria-hidden="true" /> A plan that moves with you</span><span>JUST FOR YOU</span></div>
+              <div className="preview-next-step"><span className="preview-next-step-icon"><ArrowUpRight aria-hidden="true" /></span><span><strong>Up next</strong><br />Share the story with your team</span></div>
             </div>
+            <div aria-hidden="true" className="preview-caption"><span>YOUR LAUNCH, ONE CLEAR VIEW</span><span>01 / 03</span></div>
+          </aside>
+        </section>
+
+        <section aria-labelledby="how-it-works-title" className="how-section" id="how-it-works">
+          <div className="section-intro">
+            <span className="section-kicker">A SMALLER STEP, A BIGGER PICTURE</span>
+            <h2 id="how-it-works-title">Less keeping track.<br /><span>More moving forward.</span></h2>
+            <p>Your launch has a lot of pieces. Keep the important ones in view, without adding another complicated system.</p>
+          </div>
+          <div className="feature-grid">
+            {features.map(({ icon: Icon, number, title, description }) => (
+              <article className="feature-card" key={number}>
+                <div className="feature-card-top"><span className="feature-icon"><Icon aria-hidden="true" /></span><span className="feature-number">{number}</span></div>
+                <h3>{title}</h3>
+                <p>{description}</p>
+              </article>
+            ))}
           </div>
         </section>
 
-        <section aria-label="How Mthiya LaunchKit helps" className="landing-features">
-          {features.map(({ icon: Icon, title, description }) => (
-            <article className="feature-card" key={title}>
-              <span aria-hidden="true" className="feature-icon"><Icon /></span>
-              <h2>{title}</h2>
-              <p>{description}</p>
-            </article>
-          ))}
+        <section aria-labelledby="toolkit-title" className="launch-cta" id="toolkit">
+          <div className="cta-mark" aria-hidden="true"><ArrowUpRight /></div>
+          <div className="cta-copy">
+            <span className="section-kicker">YOUR NEXT CHAPTER STARTS HERE</span>
+            <h2 id="toolkit-title">Make space for a launch you&apos;re proud of.</h2>
+            <p>Bring the big goal and the next small step into the same view.</p>
+          </div>
+          <Link className="button-link cta-button" href="/sign-up">Create your plan <ArrowRight aria-hidden="true" /></Link>
         </section>
-        <div className="landing-proof"><Sparkles aria-hidden="true" /> A little structure goes a long way.</div>
       </main>
+
+      <footer className="site-footer">
+        <Brand />
+        <span>For the big idea, and every step that gets it there.</span>
+        <div className="footer-links"><Link href="#how-it-works">How it works</Link><Link href="/sign-in">Sign in</Link></div>
+      </footer>
     </div>
   )
 }
